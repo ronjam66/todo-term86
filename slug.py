@@ -7,3 +7,4 @@ def slug(s: str) -> str:
 
 if __name__ == '__main__':
     print(slug(' '.join(sys.argv[1:]) or 'hello world'))
+# off by one? check later
